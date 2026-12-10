@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Dhivya! 👋
 
-<!--
-**Dhivi-balu-47/Dhivi-balu-47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science and Business Systems Student
 
-Here are some ideas to get you started:
+💻 Interested in Web Development and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Java
+- HTML
+- CSS
+- JavaScript
+- Problem Solving
+
+## Projects
+
+### FOCUS FLOW – Smart Study Planner
+A web application for managing study tasks, tracking daily progress, and using a focus timer.
+
+- [Live Demo](https://dhivi-balu-47.github.io/FOCUS-FLOW/)
+- [GitHub Repository](https://github.com/Dhivi-balu-47/FOCUS-FLOW)
+
+## Connect with Me
+- LinkedIn: Add your LinkedIn profile URL here
